@@ -1,0 +1,222 @@
+/* Movie Card Netflix Style */
+.movie-card {
+  display: flex;
+  align-items: center;
+  gap: 1.2rem;
+  background: #232526;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+  padding: 1rem;
+  margin-bottom: 1.2rem;
+  cursor: pointer;
+  transition: background 0.2s, box-shadow 0.2s;
+}
+.movie-card:hover {
+  background: #333;
+  box-shadow: 0 4px 16px rgba(229,9,20,0.12);
+}
+.movie-card-poster {
+  width: 60px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 6px;
+  background: #181818;
+}
+.movie-card-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.movie-card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 0.2rem;
+}
+.movie-card-year {
+  color: #aaa;
+  font-size: 0.98rem;
+}
+/* Netflix-style App Background */
+.app-bg {
+  min-height: 100vh;
+  background: linear-gradient(120deg, #141414 0%, #232526 100%);
+  color: #fff;
+  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+}
+
+/* Netflix-style Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #181818;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+.navbar-logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #e50914;
+  letter-spacing: 2px;
+}
+.navbar-links {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.navbar-link {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background 0.2s, color 0.2s;
+}
+.navbar-link.active, .navbar-link:hover {
+  background: #e50914;
+  color: #fff;
+}
+
+/* Main Content */
+.main-content {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 2rem;
+  background: rgba(24,24,24,0.95);
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.3);
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.section-title {
+  font-size: 2rem;
+  color: #e50914;
+  margin-bottom: 1.5rem;
+}
+
+.watchlist-section {
+  padding: 2rem 0;
+}
+
+.error-text {
+  color: #e50914;
+  font-weight: 500;
+  margin-top: 1rem;
+}
+.loading-text {
+  color: #fff;
+  margin-top: 1rem;
+}
+.placeholder {
+  color: #aaa;
+  text-align: center;
+  margin-top: 2rem;
+}
+
+/* Watchlist Movie Item */
+.watchlist-movie {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #232526;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+.watchlist-movie-title {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+.watchlist-remove-btn {
+  background: #e50914;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 0.4rem 1rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.watchlist-remove-btn:hover {
+  background: #b0060f;
+}
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
